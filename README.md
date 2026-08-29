@@ -44,6 +44,30 @@ I am interested in **web development, programming, technology, problem solving, 
 - 🧩 Problem Solving
 - 🚀 Real-World Project Development
 
+## 💻 KISHOREKUMAR K.T
+
+```text
+██╗  ██╗██╗███████╗██╗  ██╗ ██████╗ ██████╗ ███████╗██╗  ██╗██╗   ██╗███╗   ███╗ █████╗ ██████╗
+██║ ██╔╝██║██╔════╝██║  ██║██╔═══██╗██╔══██╗██╔════╝██║ ██╔╝██║   ██║████╗ ████║██╔══██╗██╔══██╗
+█████╔╝ ██║███████╗███████║██║   ██║██████╔╝█████╗  █████╔╝ ██║   ██║██╔████╔██║███████║██████╔╝
+██╔═██╗ ██║╚════██║██╔══██║██║   ██║██╔══██╗██╔══╝  ██╔═██╗ ██║   ██║██║╚██╔╝██║██╔══██║██╔══██╗
+██║  ██╗██║███████║██║  ██║╚██████╔╝██║  ██║███████╗██║  ██╗╚██████╔╝██║ ╚═╝ ██║██║  ██║██║  ██║
+╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝
+
+NAME ............... KISHOREKUMAR K.T
+ROLE ............... ECE Student & Co-ordinator
+FOCUS .............. Web Development / Programming
+BUILDING ........... Web Projects & Practical Solutions
+EDUCATION .......... B.E. Electronics & Communication Engineering
+COLLEGE ............ VSB Engineering College, Karur
+SKILLS ............. Java / Python / HTML / CSS / MySQL
+TOOLS .............. Git / GitHub / VS Code
+PROJECT ............ Smart Agri Management System
+WEBSITE ............ VSBECE.ONLINE
+ACHIEVEMENT ........ Student Co-ordinator
+LOCATION ........... Karur, Tamil Nadu
+STATUS ............. Always Learning & Building 🚀
+
 ---
 
 ## 💻 Technical Skills
@@ -208,3 +232,4 @@ A web platform created for **VSB Engineering College ECE**, providing a digital 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:1976D2,55:0D47A1,100:061A40"/>
 
 </div>
+
