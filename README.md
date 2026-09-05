@@ -46,7 +46,6 @@ I am interested in **web development, programming, technology, problem solving, 
 
 ## 💻 KISHOREKUMAR K.T
 
-```text
 ██╗  ██╗██╗███████╗██╗  ██╗ ██████╗ ██████╗ ███████╗██╗  ██╗██╗   ██╗███╗   ███╗ █████╗ ██████╗
 ██║ ██╔╝██║██╔════╝██║  ██║██╔═══██╗██╔══██╗██╔════╝██║ ██╔╝██║   ██║████╗ ████║██╔══██╗██╔══██╗
 █████╔╝ ██║███████╗███████║██║   ██║██████╔╝█████╗  █████╔╝ ██║   ██║██╔████╔██║███████║██████╔╝
@@ -67,8 +66,6 @@ WEBSITE ............ VSBECE.ONLINE
 ACHIEVEMENT ........ Student Co-ordinator
 LOCATION ........... Karur, Tamil Nadu
 STATUS ............. Always Learning & Building 🚀
-
----
 
 ## 💻 Technical Skills
 
@@ -232,4 +229,6 @@ A web platform created for **VSB Engineering College ECE**, providing a digital 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:1976D2,55:0D47A1,100:061A40"/>
 
 </div>
+
+
 
